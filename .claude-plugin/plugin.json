@@ -1,0 +1,11 @@
+﻿{
+  "name": "claude-company",
+  "version": "0.1.0",
+  "description": "AIエージェントによるコンテンツ作成・SNS運用自動化プラグイン",
+  "skills": [
+    "skills/buzz_post",
+    "skills/engagement",
+    "skills/free_note",
+    "skills/paid_note"
+  ]
+}
